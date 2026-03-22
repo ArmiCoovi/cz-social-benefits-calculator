@@ -1,0 +1,23 @@
+{
+  "name": "cz-social-benefits-calculator",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/kit": "latest",
+    "@sveltejs/vite-plugin-svelte": "latest",
+    "svelte": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "svelte-apexcharts": "latest"
+  },
+  "dependencies": {
+    "apexcharts": "latest",
+    "html2pdf.js": "latest",
+    "puppeteer": "latest"
+  }
+}
