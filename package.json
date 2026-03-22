@@ -8,12 +8,13 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@sveltejs/adapter-vercel": "^6.3.3",
     "@sveltejs/kit": "latest",
     "@sveltejs/vite-plugin-svelte": "latest",
     "svelte": "latest",
-    "vite": "latest",
+    "svelte-apexcharts": "latest",
     "typescript": "latest",
-    "svelte-apexcharts": "latest"
+    "vite": "latest"
   },
   "dependencies": {
     "apexcharts": "latest",
